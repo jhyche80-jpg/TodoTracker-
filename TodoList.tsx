@@ -1,4 +1,4 @@
-import React, { useContext } from "react"
+import  { useContext } from "react"
 import { infoContext } from "./context"
 import TodoItem from "./TodoItem"
 
